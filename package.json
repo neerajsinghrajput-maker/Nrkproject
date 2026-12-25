@@ -1,0 +1,13 @@
+{
+  "name": "devkrapa-corridor-3d-township",
+  "version": "1.0.0",
+  "description": "Interactive 3D Township Masterplan for Devkrapa Corridor (Siddham Infra Projects Pvt. Ltd.) using Three.js, Vite, and Blender.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
