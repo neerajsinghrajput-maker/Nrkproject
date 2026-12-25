@@ -1,0 +1,100 @@
+{
+  "project_name": "DEVKRAPA CORRIDOR",
+  "developer": "Siddham Infra Projects Pvt. Ltd.",
+  "source_reference": "DEVKRAPA-CORRIDOR-Siddham-Infra-Projects-Pvt-Ltd.pdf (Page 23 Masterplan & Pages 1-22 Renders)",
+  "verified_dimensions": {
+    "front_road": "30.0 M. PROPOSED ROAD (2 Entry/Exit Gates)",
+    "internal_main_roads": "9.00 M WIDE ROAD (West & East vertical boulevards)",
+    "garden_south_cross_road": "7.50 M WIDE ROAD (3)",
+    "blocks": [
+      {
+        "block": "Block 2 (East South)",
+        "plots": "3 to 18",
+        "size": "57' x 25' (17.37m x 7.62m)",
+        "additional": [
+          "19",
+          "20",
+          "SR1",
+          "SR2"
+        ]
+      },
+      {
+        "block": "Bottom Center Block",
+        "plots": "21 to 27, 32 to 38",
+        "size": "55' x 25' (16.76m x 7.62m)",
+        "additional": [
+          "SR28",
+          "29",
+          "30",
+          "SR31"
+        ]
+      },
+      {
+        "block": "West South Block",
+        "plots": "40 to 49",
+        "size": "55'6\" x 25' to 57'5\" x 25'",
+        "additional": [
+          "39",
+          "SR50",
+          "SR51"
+        ]
+      },
+      {
+        "block": "West North Block",
+        "plots": "53 to 69",
+        "size": "20' x 41'6\" to 20' x 44'2\"",
+        "additional": [
+          "52",
+          "S.T.P."
+        ]
+      },
+      {
+        "block": "Block 5 (Center Upper South)",
+        "plots": "78 to 90",
+        "size": "40' x 20' (12.19m x 6.10m)"
+      },
+      {
+        "block": "Block 6 (Center Upper North)",
+        "plots": "71 to 77, 91 to 97",
+        "size": "40' x 20' (12.19m x 6.10m)"
+      },
+      {
+        "block": "Block 6 (East Upper)",
+        "plots": "99 to 113",
+        "size": "40' x 20'",
+        "additional": [
+          "L1-L6 (35' x 20')",
+          "E1-E10 (35' x 12')",
+          "114",
+          "115"
+        ]
+      }
+    ],
+    "amenities": [
+      "GARDEN-1",
+      "TEMPLE",
+      "Lotus Roundabout & Fountain",
+      "PARK(2) Kids Park & Water Tower",
+      "PARK(3)",
+      "PARK(4)",
+      "S.T.P."
+    ]
+  },
+  "assumed_dimensions_clearly_marked": {
+    "diagonal_road_width_m": 18.0,
+    "diagonal_road_angle_deg": 22.0,
+    "footpath_width_m": 1.2,
+    "entrance_gate_height_m": 8.4,
+    "water_tower_total_height_m": 16.8,
+    "leaf_pergola_height_m": 4.0,
+    "villa_height_range_m": "6.8m to 7.6m (G+1 modern villas)",
+    "boundary_wall_height_m": 2.2,
+    "streetlight_height_m": 5.5
+  },
+  "unavailable_in_pdf": [
+    "Official RERA registration number",
+    "Exact GPS latitude/longitude coordinates",
+    "Per sq. ft. pricing & EMI rate card",
+    "Official distance table to Indore airport/railway station"
+  ]
+}
