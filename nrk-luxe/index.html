@@ -829,7 +829,7 @@ R.shadowMap.autoUpdate=false;const h0=+(q.get('h')??17.6);$('time').value=h0*60;
  const base=setTime;setTime=(h,force)=>{base(h,force);let i=0;while(i<keys.length-2&&h>keys[i+1][0])i++;const [a,ia]=keys[i],[b,ib]=keys[i+1],f=THREE.MathUtils.smoothstep(h,a,b);
   const w=[0,0,0,0];w[ia]+=1-f;w[ib]+=f;su.w.value.fromArray(w);scene.fog.color.setRGB(0,0,0);w.forEach((v,j)=>{scene.fog.color.r+=fogs[j].r*v;scene.fog.color.g+=fogs[j].g*v;scene.fog.color.b+=fogs[j].b*v;});
   const d=w[1],mix=THREE.MathUtils.lerp;sun.color.lerp(warm,d);sun.intensity=mix(sun.intensity,3.4,d);hemi.intensity=mix(hemi.intensity,.3,d);R.toneMappingExposure=mix(R.toneMappingExposure,1,d);
-  if(d>.5){scene.environment=dayEnv;scene.environmentRotation.y=Math.PI/2;scene.environmentIntensity=.85;}else{scene.environment=envRT.texture;scene.environmentRotation.y=0;}};
+  if(d>.5){scene.environment=dayEnv;scene.environmentRotation.y=Math.PI/2;scene.environmentIntensity=.85;}else{scene.environment=envRT?envRT.texture:dayEnv;scene.environmentRotation.y=envRT?0:Math.PI/2;}};
  const timed=setTime;setTime=(h,force)=>{timed(h,force);gU.sunDir.value.copy(U.sunD.value);gU.sunCol.value.copy(U.sunC.value);applyWeather();lightStamp++;probeDirty=performance.now();};
  const h=15.6;$('time').value=h*60;setTime(h,true);$('map').textContent='';R.shadowMap.needsUpdate=true;touch();}
 
